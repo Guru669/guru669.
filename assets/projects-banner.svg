@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 60" width="100%">
+  <defs>
+    <linearGradient id="projectsGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06B6D4;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:0" />
+    </linearGradient>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.8; }
+      }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#0a0a0a" />
+
+  <!-- Project Cards -->
+  <rect x="100" y="15" width="40" height="30" rx="4" fill="#00D4FF" class="pulse" style="animation-delay: 0s;" opacity="0.4" />
+  <rect x="150" y="15" width="40" height="30" rx="4" fill="#8B5CF6" class="pulse" style="animation-delay: 0.2s;" opacity="0.4" />
+  <rect x="200" y="15" width="40" height="30" rx="4" fill="#06B6D4" class="pulse" style="animation-delay: 0.4s;" opacity="0.4" />
+
+  <rect x="560" y="15" width="40" height="30" rx="4" fill="#8B5CF6" class="pulse" style="animation-delay: 0s;" opacity="0.4" />
+  <rect x="610" y="15" width="40" height="30" rx="4" fill="#00D4FF" class="pulse" style="animation-delay: 0.2s;" opacity="0.4" />
+  <rect x="660" y="15" width="40" height="30" rx="4" fill="#06B6D4" class="pulse" style="animation-delay: 0.4s;" opacity="0.4" />
+
+  <!-- Center Line -->
+  <line x1="0" y1="30" x2="800" y2="30" stroke="url(#projectsGradient)" stroke-width="2" opacity="0.5" />
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500">
+  <defs>
+    <linearGradient id="globeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00D4FF;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#8B5CF6;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:0.3" />
+    </linearGradient>
+    <style>
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.7; }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+      }
+      .rotate { animation: rotate 20s linear infinite; transform-origin: center; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      .float { animation: float 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Globe Circle -->
+  <circle cx="250" cy="250" r="180" fill="url(#globeGradient)" class="pulse" />
+
+  <!-- Rotating Ring 1 -->
+  <g class="rotate">
+    <ellipse cx="250" cy="250" rx="180" ry="60" fill="none" stroke="#00D4FF" stroke-width="2" opacity="0.4" />
+  </g>
+
+  <!-- Rotating Ring 2 -->
+  <g class="rotate" style="animation-duration: 25s; animation-direction: reverse;">
+    <ellipse cx="250" cy="250" rx="60" ry="180" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.4" />
+  </g>
+
+  <!-- Rotating Ring 3 -->
+  <g class="rotate" style="animation-duration: 30s;">
+    <ellipse cx="250" cy="250" rx="130" ry="130" fill="none" stroke="#06B6D4" stroke-width="2" opacity="0.4" />
+  </g>
+
+  <!-- Contribution Dots (representing contributions) -->
+  <g class="float">
+    <circle cx="250" cy="100" r="8" fill="#00D4FF" opacity="0.8" />
+    <circle cx="350" cy="200" r="6" fill="#8B5CF6" opacity="0.8" />
+    <circle cx="300" cy="350" r="7" fill="#06B6D4" opacity="0.8" />
+    <circle cx="150" cy="300" r="5" fill="#00D4FF" opacity="0.8" />
+    <circle cx="200" cy="150" r="6" fill="#8B5CF6" opacity="0.8" />
+    <circle cx="400" cy="250" r="7" fill="#06B6D4" opacity="0.8" />
+    <circle cx="100" cy="200" r="5" fill="#00D4FF" opacity="0.8" />
+    <circle cx="280" cy="280" r="6" fill="#8B5CF6" opacity="0.8" />
+  </g>
+
+  <!-- Center Glow -->
+  <circle cx="250" cy="250" r="50" fill="url(#globeGradient)" opacity="0.5" class="pulse" />
+  <circle cx="250" cy="250" r="30" fill="#ffffff" opacity="0.1" class="pulse" style="animation-delay: 1s;" />
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="60">
+  <defs>
+    <linearGradient id="pythonGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3776AB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFD43B;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .spin { animation: spin 10s linear infinite; transform-origin: center; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g class="spin">
+    <circle cx="30" cy="30" r="25" fill="none" stroke="#3776AB" stroke-width="3" opacity="0.3" />
+    <circle cx="30" cy="30" r="20" fill="none" stroke="#FFD43B" stroke-width="2" opacity="0.3" />
+  </g>
+
+  <text x="30" y="38" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold" fill="#3776AB" class="pulse">🐍</text>
+</svg>

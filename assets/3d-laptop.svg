@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400">
+  <defs>
+    <linearGradient id="screenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lidGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a3e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="baseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a3a4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a2a3e;stop-opacity:1" />
+    </linearGradient>
+    <filter id="screenGlow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes codeLine {
+        0% { width: 0; }
+        100% { width: 80%; }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      .code-line { animation: codeLine 2s ease-out infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Laptop Base (perspective) -->
+  <path d="M20,200 L380,200 L380,220 L20,220 Z" fill="url(#baseGradient)" />
+  <path d="M20,200 L100,180 L380,180 L380,200 L20,200 Z" fill="url(#baseGradient)" />
+
+  <!-- Laptop Screen -->
+  <rect x="50" y="40" width="300" height="160" rx="8" fill="url(#lidGradient)" />
+  <rect x="60" y="50" width="280" height="140" rx="4" fill="url(#screenGradient)" filter="url(#screenGlow)" />
+
+  <!-- Screen Content - Code Lines -->
+  <g transform="translate(70, 70)">
+    <rect x="0" y="0" width="30" height="6" rx="2" fill="#00D4FF" class="code-line" style="animation-delay: 0s;" />
+    <rect x="0" y="15" width="50" height="6" rx="2" fill="#8B5CF6" class="code-line" style="animation-delay: 0.2s;" />
+    <rect x="0" y="30" width="40" height="6" rx="2" fill="#06B6D4" class="code-line" style="animation-delay: 0.4s;" />
+    <rect x="0" y="45" width="60" height="6" rx="2" fill="#00D4FF" class="code-line" style="animation-delay: 0.6s;" />
+    <rect x="0" y="60" width="35" height="6" rx="2" fill="#8B5CF6" class="code-line" style="animation-delay: 0.8s;" />
+    <rect x="0" y="75" width="45" height="6" rx="2" fill="#06B6D4" class="code-line" style="animation-delay: 1s;" />
+    <rect x="70" y="75" width="8" height="6" rx="2" fill="#ffffff" class="cursor" />
+  </g>
+
+  <!-- Screen Glow Effect -->
+  <rect x="60" y="50" width="280" height="140" rx="4" fill="none" stroke="#00D4FF" stroke-width="2" opacity="0.3" filter="url(#screenGlow)" />
+
+  <!-- Keyboard Hint -->
+  <g transform="translate(80, 185)">
+    <rect x="0" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="20" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="40" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="60" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="80" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="100" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="120" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="140" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="160" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+    <rect x="180" y="0" width="15" height="8" rx="1" fill="#4a4a5e" />
+  </g>
+
+  <!-- Trackpad -->
+  <rect x="140" y="205" width="120" height="10" rx="2" fill="#3a3a4e" />
+</svg>
