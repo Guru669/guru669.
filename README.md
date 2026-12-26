@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- 3D Hero Banner -->
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/hero-banner.svg" alt="3D Hero Banner" width="100%" />
+  <img src="assets/hero-banner.svg" alt="3D Hero Banner" width="100%" />
 
   <!-- Animated Name with Glow Effect -->
   <h1 align="center">
@@ -15,7 +15,7 @@
 
   <!-- 3D Floating Elements -->
   <div align="center">
-    <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/3d-laptop.svg" width="400" alt="3D Laptop" />
+    <img src="assets/3d-laptop.svg" width="400" alt="3D Laptop" />
   </div>
 
   <!-- Profile Views Counter -->
@@ -30,7 +30,7 @@
 I'm **Guru Prasanth** (aka **GURU.DEV**), a **Computer Science Engineering** student at **Sri Shakthi Institute of Engineering and Technology** (Class of 2028). I'm an aspiring **Software Developer** passionate about building innovative solutions.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/3d-workspace.svg" width="600" alt="3D Workspace" />
+  <img src="assets/3d-workspace.svg" width="600" alt="3D Workspace" />
 </div>
 
 ### 💡 What I Do
@@ -49,42 +49,42 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 ## 🎨 3D Tech Stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/tech-stack-banner.svg" width="100%" alt="Tech Stack Banner" />
+  <img src="assets/tech-stack-banner.svg" width="100%" alt="Tech Stack Banner" />
 </div>
 
 ### 💻 Programming Languages
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/python.svg" width="60" alt="Python" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/java.svg" width="60" alt="Java" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/javascript.svg" width="60" alt="JavaScript" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/typescript.svg" width="60" alt="TypeScript" />
+  <img src="assets/icons/python.svg" width="60" alt="Python" />
+  <img src="assets/icons/java.svg" width="60" alt="Java" />
+  <img src="assets/icons/javascript.svg" width="60" alt="JavaScript" />
+  <img src="assets/icons/typescript.svg" width="60" alt="TypeScript" />
 </div>
 
 ### ⚛️ Frontend Technologies
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/react.svg" width="60" alt="React" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/html5.svg" width="60" alt="HTML5" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/css3.svg" width="60" alt="CSS3" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/tailwind.svg" width="60" alt="Tailwind" />
+  <img src="assets/icons/react.svg" width="60" alt="React" />
+  <img src="assets/icons/html5.svg" width="60" alt="HTML5" />
+  <img src="assets/icons/css3.svg" width="60" alt="CSS3" />
+  <img src="assets/icons/tailwind.svg" width="60" alt="Tailwind" />
 </div>
 
 ### ⚙️ Backend & Databases
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/nodejs.svg" width="60" alt="Node.js" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/fastapi.svg" width="60" alt="FastAPI" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/mongodb.svg" width="60" alt="MongoDB" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/mysql.svg" width="60" alt="MySQL" />
+  <img src="assets/icons/nodejs.svg" width="60" alt="Node.js" />
+  <img src="assets/icons/fastapi.svg" width="60" alt="FastAPI" />
+  <img src="assets/icons/mongodb.svg" width="60" alt="MongoDB" />
+  <img src="assets/icons/mysql.svg" width="60" alt="MySQL" />
 </div>
 
 ### 🛠️ Tools
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/git.svg" width="60" alt="Git" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/github.svg" width="60" alt="GitHub" />
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/icons/vscode.svg" width="60" alt="VS Code" />
+  <img src="assets/icons/git.svg" width="60" alt="Git" />
+  <img src="assets/icons/github.svg" width="60" alt="GitHub" />
+  <img src="assets/icons/vscode.svg" width="60" alt="VS Code" />
 </div>
 
 ---
@@ -92,7 +92,7 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 ## 📊 GitHub Statistics in 3D
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/stats-banner.svg" width="100%" alt="Stats Banner" />
+  <img src="assets/stats-banner.svg" width="100%" alt="Stats Banner" />
 </div>
 
 <div align="center">
@@ -113,7 +113,7 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 ## 🏆 3D Contribution Visualization
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/contribution-globe.svg" width="500" alt="3D Contribution Globe" />
+  <img src="assets/contribution-globe.svg" width="500" alt="3D Contribution Globe" />
 </div>
 
 <div align="center">
@@ -125,7 +125,7 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 ## 🚀 Featured Projects
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/projects-banner.svg" width="100%" alt="Projects Banner" />
+  <img src="assets/projects-banner.svg" width="100%" alt="Projects Banner" />
 </div>
 
 ### 🤖 MyML Studio
@@ -171,7 +171,7 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 ## 🌟 Achievements
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/achievements-banner.svg" width="100%" alt="Achievements Banner" />
+  <img src="assets/achievements-banner.svg" width="100%" alt="Achievements Banner" />
 </div>
 
 - 🎓 **Computer Science Engineering Student** — Sri Shakthi Institute of Engineering and Technology
@@ -184,7 +184,7 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 ## 📫 Connect With Me
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/contact-banner.svg" width="100%" alt="Contact Banner" />
+  <img src="assets/contact-banner.svg" width="100%" alt="Contact Banner" />
 </div>
 
 <div align="center">
@@ -204,7 +204,7 @@ I'm passionate about solving real-world problems through technology. From AI-pow
 <div align="center">
 
   <!-- 3D Footer Animation -->
-  <img src="https://raw.githubusercontent.com/Guru669/guru669./main/assets/footer-animation.svg" width="100%" alt="Footer Animation" />
+  <img src="assets/footer-animation.svg" width="100%" alt="Footer Animation" />
 
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=600&size=24&duration=2000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile;Let's+build+something+amazing+together" alt="Footer Message" />
